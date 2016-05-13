@@ -10,20 +10,22 @@
 ### Data Visualization:
 
 ## To Do
-1. Data clean-up rules
+1. Data clean-up rules (Salma)
  * Remove "universal" ingredients
  * Remove low freq. ingredients
  * Remove or replace non-ASCII symbols
  * Remove punctuations
 
-2. tf-idf
+2. tf-idf (Sharon)
 [scikit-learn tf-idf](http://scikit-learn.org/stable/modules/feature_extraction.html#tfidf-term-weighting)
 
 # Week 2 (May 12, 2016)
 
 ## To Do
-1. Try to use at least 2 different classificators
+1. Try to use at least 2 different classifiers
+ * Linear SVC
+ * Naive Bayes
 
 2. Use cross-validation
 
-3. Investigate your favorite classification and present to others
+3. Investigate your favorite classifiers and present to others
