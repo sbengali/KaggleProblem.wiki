@@ -2,6 +2,10 @@
 
 ## Data Exploration
 
+### Features Generating:
+
+### Data Visualization:
+
 ## To Do
 * Data clean-up rules
 * TF-IDF scoring
