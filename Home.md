@@ -11,6 +11,7 @@
 
 ## To Do
 1. Data clean-up rules
+ * Remove "universal" ingredients
  * Remove low freq. ingredients
  * Remove or replace non-ASCII symbols
  * Remove punctuations
