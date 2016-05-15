@@ -11,10 +11,13 @@
 
 ## To Do
 1. Data clean-up rules (Salma)
+ * Convert to lowercase letters
+ * Remove or replace non-ASCII symbols
+ * Remove punctuations, such as semicolons and commas
+ * Remove all parentheses and enclosed strings, e.g., "(14 oz.)"
+ * Remove all food adjectives, e.g., "sweet"
  * Remove "universal" ingredients
  * Remove low freq. ingredients
- * Remove or replace non-ASCII symbols
- * Remove punctuations
 
 2. tf-idf (Sharon)
 [scikit-learn tf-idf](http://scikit-learn.org/stable/modules/feature_extraction.html#tfidf-term-weighting)
