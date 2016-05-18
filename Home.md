@@ -26,8 +26,12 @@
 
 ## To Do
 1. Try to use at least 2 different classifiers
- * Linear SVC
- * Naive Bayes
+ * Logistic Regression without tf-idf: 0.46465
+ * Logistic Regression with tf-idf: 0.44250
+ * Linear SVC with tf-idf: 0.43903
+ * Linear SVC without tf-idf: 
+ * Multinomial Naive Bayes without tf-idf: 0.42669
+ * Multinomial Naive Bayes with tf-idf: 0.22655
 
 2. Use cross-validation
 
