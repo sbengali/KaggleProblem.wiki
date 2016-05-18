@@ -20,7 +20,6 @@
  * Remove low freq. ingredients
 
 2. tf-idf (Sharon)
-[scikit-learn tf-idf](http://scikit-learn.org/stable/modules/feature_extraction.html#tfidf-term-weighting)
 
 # Week 2 (May 12, 2016)
 
