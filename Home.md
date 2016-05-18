@@ -15,9 +15,8 @@
  * Remove or replace non-ASCII symbols
  * Remove punctuations, such as semicolons and commas
  * Remove all parentheses and enclosed strings, e.g., "(14 oz.)"
- * Remove all food adjectives, e.g., "sweet"
- * Remove "universal" ingredients
- * Remove low freq. ingredients
+ * Remove brand names
+ * Remove all food adjectives, e.g., "frozen"
 
 2. tf-idf (Sharon)
 
