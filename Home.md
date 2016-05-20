@@ -31,6 +31,6 @@
  * Multinomial Naive Bayes without tf-idf: 0.42669
  * Multinomial Naive Bayes with tf-idf: 0.22655
 
-2. Use cross-validation
+2. Used 8 fold cross-validation
 
 3. Investigate your favorite classifiers and present to others
