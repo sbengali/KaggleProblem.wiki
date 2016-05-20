@@ -10,7 +10,7 @@
 ### Data Visualization:
 
 ## To Do
-1. Data clean-up rules (Salma)
+1. Data clean-up rules
  * Convert to lowercase letters
  * Remove or replace non-ASCII symbols
  * Remove punctuations, such as semicolons and commas
@@ -18,7 +18,7 @@
  * Remove brand names
  * Remove all food adjectives, e.g., "frozen"
 
-2. tf-idf (Sharon)
+2. tf-idf
 
 # Week 2 (May 12, 2016)
 
