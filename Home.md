@@ -2,14 +2,14 @@
 
 ## Data Exploration
 
-### Features Generating:
-* tf-idf
-* "bag-of-words"
+### **Features to consider:**
+* Tf-Idf
+* Bag-of-words
 * Number of ingredients
 
-### Data Visualization:
+### **Data Visualization:**
 
-## To Do
+## **To Do**
 1. Data clean-up rules
  * Convert to lowercase letters
  * Remove or replace non-ASCII symbols
@@ -18,18 +18,31 @@
  * Remove brand names
  * Remove all food adjectives, e.g., "frozen"
 
-2. tf-idf
+**Method:** 
+Make a list of all brand names and adjectives, as well as Unicode symbols created by changes in encoding. Filter these out from each ingredient. 
+
+**Results:**
+Input ingredients: "low-fat mayonnaise, pepper, salt, baking potatoes, eggs, spicy brown mustard"
+Filtered ingredients: "mayonnaise,pepper,salt,bakingpotatoes,eggs,spicybrownmustard"
+
+Filtering can be adjusted as needed.
+ 
+2. Tf-Idf
+**Results: **
+We calculated the TF-IDF weights for using as a feature input to the classifier.
 
 # Week 2 (May 12, 2016)
 
 1. Try to use at least 2 different classifiers
- * Logistic Regression without tf-idf: 0.46465
- * Logistic Regression with tf-idf: 0.44250
- * Linear SVC with tf-idf: 0.43903
- * Linear SVC without tf-idf: 
- * Multinomial Naive Bayes without tf-idf: 0.42669
- * Multinomial Naive Bayes with tf-idf: 0.22655
 
-2. Used 8 fold cross-validation
+2. Use 8 fold cross-validation
 
 3. Investigate your favorite classifiers and present to others
+
+**Results: **
+* Logistic Regression without tf-idf: 0.46465
+* Logistic Regression with tf-idf: 0.44250
+* Linear SVC with tf-idf: 0.43903
+* Linear SVC without tf-idf: 
+* Multinomial Naive Bayes without tf-idf: 0.42669
+* Multinomial Naive Bayes with tf-idf: 0.22655
