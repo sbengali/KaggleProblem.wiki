@@ -47,3 +47,9 @@ We calculated the TF-IDF weights for using as a feature input to the classifier.
 * Linear SVC without tf-idf: 
 * Multinomial Naive Bayes without tf-idf: 0.42669
 * Multinomial Naive Bayes with tf-idf: 0.22655
+
+# Week 3 (May 19, 2016)
+To do:
+1. Run NLP on data using NLTK to pick out nouns and adjectives. Join nouns and remove adjectives
+2. Sort ingredients list for each recipe alphabetically
+3. Use N-Grams to play with results of using different ingredient combinations
