@@ -11,6 +11,7 @@
 
 ## **To Do**
 1. Data clean-up rules
+ * Use NLP to recognize adjectives
  * Convert to lowercase letters
  * Remove or replace non-ASCII symbols
  * Remove punctuations, such as semicolons and commas
