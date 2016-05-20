@@ -22,7 +22,6 @@
 
 # Week 2 (May 12, 2016)
 
-## To Do
 1. Try to use at least 2 different classifiers
  * Logistic Regression without tf-idf: 0.46465
  * Logistic Regression with tf-idf: 0.44250
