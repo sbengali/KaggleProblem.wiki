@@ -53,3 +53,4 @@ To do:
 1. Run NLP on data using NLTK to pick out nouns and adjectives. Join nouns and remove adjectives
 2. Sort ingredients list for each recipe alphabetically
 3. Use N-Grams to play with results of using different ingredient combinations
+4. Try logistic regression classifier with different parameters
