@@ -3,20 +3,17 @@
 ## Data Exploration
 
 ### **Features to consider:**
-* Tf-Idf
+* TF-IDF
 * Bag-of-words
-* Number of ingredients
+* Frequency of ingredients
 
-### **Data Visualization:**
-
-## Data clean-up rules
+### Data clean-up rules
  * Use NLP to recognize adjectives
  * Convert to lowercase letters
  * Remove or replace non-ASCII symbols
  * Remove punctuations, such as semicolons and commas
  * Remove all parentheses and enclosed strings, e.g., "(14 oz.)"
- * Remove brand names
- * Remove all food adjectives, e.g., "frozen"
+ * Remove brand names?
 
 **Method:** 
 Make a list of all brand names and adjectives, as well as Unicode symbols created by changes in encoding. Filter these out from each ingredient. 
@@ -26,11 +23,13 @@ Input ingredients: "low-fat mayonnaise, pepper, salt, baking potatoes, eggs, spi
 Filtered ingredients: "mayonnaise,pepper,salt,bakingpotatoes,eggs,spicybrownmustard"
 
 Filtering can be adjusted as needed.
- 
-TF-IDF
+
+###Calculating features
+
+**Method:** We experimented running the TF-IDF statistical calculation on the data.
 
 **Results:**
-We calculated the TF-IDF weights for using as a feature input to the classifier.
+We calculated the TF-IDF weights for use as a feature input to the classifier.
 
 # Week 2 (May 12, 2016)
 
@@ -40,17 +39,19 @@ We calculated the TF-IDF weights for using as a feature input to the classifier.
 
 3. Investigate your favorite classifiers and present to others
 
-**Results: **
-* Logistic Regression without tf-idf: 0.46465
-* Logistic Regression with tf-idf: 0.44250
-* Linear SVC with tf-idf: 0.43903
-* Linear SVC without tf-idf: 
-* Multinomial Naive Bayes without tf-idf: 0.42669
-* Multinomial Naive Bayes with tf-idf: 0.22655
+###Running the data through classifiers
+
+**Results:** (Using 8 fold cross validation)
+* Logistic Regression without TF-IDF: 0.46465
+* Logistic Regression with TF-IDF: 0.44250
+* Linear SVC with TF-IDF: 0.43903
+* Linear SVC without TF-IDF: 
+* Multinomial Naive Bayes without TF-IDF: 0.42669
+* Multinomial Naive Bayes with TF-IDF: 0.22655
 
 # Week 3 (May 19, 2016)
 To do:
-* 1. Run NLP on data using NLTK to pick out nouns and adjectives. Join nouns and remove adjectives
-* 2. Sort ingredients list for each recipe alphabetically
-* 3. Use N-Grams to play with results of using different ingredient combinations
-* 4. Try logistic regression classifier with different parameters
+* Run NLP on data using NLTK to pick out nouns and adjectives. Join nouns and remove adjectives
+* Sort ingredients list for each recipe alphabetically
+* Use N-Grams to play with results of using different ingredient combinations
+* Try logistic regression classifier with different parameters
