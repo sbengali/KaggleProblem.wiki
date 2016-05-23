@@ -29,7 +29,7 @@ Filtered ingredients: "mayonnaise,pepper,salt,bakingpotatoes,eggs,spicybrownmust
 Filtering can be adjusted as needed.
  
 2. Tf-Idf
-**Results: **
+**Results:**
 We calculated the TF-IDF weights for using as a feature input to the classifier.
 
 # Week 2 (May 12, 2016)
@@ -50,7 +50,7 @@ We calculated the TF-IDF weights for using as a feature input to the classifier.
 
 # Week 3 (May 19, 2016)
 To do:
-1. Run NLP on data using NLTK to pick out nouns and adjectives. Join nouns and remove adjectives
-2. Sort ingredients list for each recipe alphabetically
-3. Use N-Grams to play with results of using different ingredient combinations
-4. Try logistic regression classifier with different parameters
+*1. Run NLP on data using NLTK to pick out nouns and adjectives. Join nouns and remove adjectives
+*2. Sort ingredients list for each recipe alphabetically
+*3. Use N-Grams to play with results of using different ingredient combinations
+*4. Try logistic regression classifier with different parameters
