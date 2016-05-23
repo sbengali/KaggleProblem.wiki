@@ -9,8 +9,7 @@
 
 ### **Data Visualization:**
 
-## **To Do**
-1. Data clean-up rules
+## Data clean-up rules
  * Use NLP to recognize adjectives
  * Convert to lowercase letters
  * Remove or replace non-ASCII symbols
@@ -28,7 +27,7 @@ Filtered ingredients: "mayonnaise,pepper,salt,bakingpotatoes,eggs,spicybrownmust
 
 Filtering can be adjusted as needed.
  
-2. Tf-Idf
+TF-IDF
 
 **Results:**
 We calculated the TF-IDF weights for using as a feature input to the classifier.
